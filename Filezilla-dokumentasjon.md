@@ -13,8 +13,10 @@
 #### Installasjon 
 For å Installere må man:
 1. Se hva du må gjøre på _Sikker nedlasting_
-2. Last ned **FREE RAM**
-3. Gå til [denne](https://orteil.dashnet.org/cookieclicker/) nettsiden
+2. Last ned **FREE RAM** på internett
+3. Gå til [denne](https://orteil.dashnet.org/cookieclicker/) nettsiden og få 100,000,000,000 cookies
 
 #### Bruk  
+ Du kan bruke Filezilla til f.eks. ..
+ Å laste ned og opp ting til en server.
 
