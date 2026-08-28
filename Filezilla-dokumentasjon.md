@@ -16,6 +16,8 @@ For å Installere må man:
 2. Last ned **FREE RAM** på internett
 3. Gå til [denne](https://orteil.dashnet.org/cookieclicker/) nettsiden og få 100,000,000,000 cookies
 
+<img src="https://www.startpage.com/av/proxy-image?piurl=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5612AQH2N2RMNuR1Jw%2Farticle-cover_image-shrink_720_1280%2Farticle-cover_image-shrink_720_1280%2F0%2F1706608946031%3Fe%3D2147483647%26v%3Dbeta%26t%3DIRwLCeV9ZTE5TZX60T25Mj-F7t_DEF_NSzjD8y44DPY&sp=1787913449T6d2d43b78ba33b18e33b35d9058fd78e980d8e8c89d2d708d64dde759bd9a3e8" alt="drawing" width="200"/>
+
 #### Bruk  
  Du kan bruke Filezilla til f.eks. ..
  Å laste ned og opp ting til en server.
