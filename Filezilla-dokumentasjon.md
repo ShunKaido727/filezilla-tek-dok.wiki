@@ -1,4 +1,4 @@
-### Velkommen til _Filezilla dokumentasjon_ her skriver jeg litt om teknisk dokumentasjon.
+### Velkommen til _Filezilla dokumentasjon_ her skriver jeg litt om Filezilla.
 
 
 #### Sikker nedlasting
